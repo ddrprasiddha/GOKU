@@ -1,0 +1,9 @@
+body{
+    background: linear-gradient(to right, rgb(12, 243, 185),rgb(249, 193, 10));
+}
+ p{
+    color: crimson;
+  }
+  .card{
+    background: linear-gradient(to left,  rgb(88, 234, 176),rgb(241, 224, 98));
+}
